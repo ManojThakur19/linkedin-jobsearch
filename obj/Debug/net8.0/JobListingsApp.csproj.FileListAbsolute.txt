@@ -1,0 +1,14 @@
+D:\Projects\linkedin-jobsearch\bin\Debug\net8.0\JobListingsApp.exe
+D:\Projects\linkedin-jobsearch\bin\Debug\net8.0\JobListingsApp.deps.json
+D:\Projects\linkedin-jobsearch\bin\Debug\net8.0\JobListingsApp.runtimeconfig.json
+D:\Projects\linkedin-jobsearch\bin\Debug\net8.0\JobListingsApp.dll
+D:\Projects\linkedin-jobsearch\bin\Debug\net8.0\JobListingsApp.pdb
+D:\Projects\linkedin-jobsearch\obj\Debug\net8.0\JobListingsApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\linkedin-jobsearch\obj\Debug\net8.0\JobListingsApp.AssemblyInfoInputs.cache
+D:\Projects\linkedin-jobsearch\obj\Debug\net8.0\JobListingsApp.AssemblyInfo.cs
+D:\Projects\linkedin-jobsearch\obj\Debug\net8.0\JobListingsApp.csproj.CoreCompileInputs.cache
+D:\Projects\linkedin-jobsearch\obj\Debug\net8.0\JobListingsApp.dll
+D:\Projects\linkedin-jobsearch\obj\Debug\net8.0\refint\JobListingsApp.dll
+D:\Projects\linkedin-jobsearch\obj\Debug\net8.0\JobListingsApp.pdb
+D:\Projects\linkedin-jobsearch\obj\Debug\net8.0\JobListingsApp.genruntimeconfig.cache
+D:\Projects\linkedin-jobsearch\obj\Debug\net8.0\ref\JobListingsApp.dll
